@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background-color: aqua;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Navigation */
+nav {
+    background-color: red;
+    text-align: center;
+    padding: 15px;
+}
+
+nav h2 {
+    color: blue;
+}
+
+nav a {
+    color: greenyellow;
+    text-decoration: none;
+    margin: 20px;
+}
+
+/* Main Container */
+.container {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+}
+
+/* Left Column */
+.left {
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Main Content */
+.main {
+    background-color: lightgreen;
+    height: 150px;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Product 1 */
+.product1 {
+    background-color:lightpink;
+    height: 150px;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Product 2 */
+.product2 {
+    background-color: lightcoral;
+    height: 150px;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 25%;
+    background-color: lawngreen;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: lightseagreen;
+    text-align: center;
+    padding: 15px;
+}
